@@ -24,7 +24,7 @@ import com.labajos.bibliocampus_api.servicios.LibroServicio;
 
 @RestController
 @RequestMapping("/api/libros")
-@CrossOrigin(origins = "http://localhost:4200")
+//@CrossOrigin(origins = "http://localhost:4200") SE QUITA PARA SUBIR A LOCALHOST
 public class LibroControlador {
 
     private final LibroServicio libroServicio;

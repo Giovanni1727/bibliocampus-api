@@ -1,5 +1,9 @@
 package com.labajos.bibliocampus_api.dto;
 
-public record SolicitudPrestamo(Long libroId) {
+import jakarta.validation.constraints.NotNull;
+
+public record SolicitudPrestamo(
+    @NotNull (message = "El libro es obligatorio")
+    Long libroId) {
     
 }
